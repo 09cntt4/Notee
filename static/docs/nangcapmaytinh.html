@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Nâng cấp Windows Home → Pro</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        color: #fff;
+        margin: 0;
+        padding: 0;
+    }
+    .container {
+        max-width: 700px;
+        margin: 50px auto;
+        background: rgba(255, 255, 255, 0.05);
+        padding: 30px 40px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+    h1 {
+        text-align: center;
+        color: #ffd700;
+        margin-bottom: 20px;
+    }
+    p {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+    .note {
+        background: rgba(255, 255, 255, 0.15);
+        padding: 15px;
+        border-left: 5px solid #ffd700;
+        margin: 20px 0;
+        border-radius: 8px;
+    }
+    code {
+        display: block;
+        background: rgba(0,0,0,0.3);
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 5px;
+        font-size: 16px;
+        color: #00ffcc;
+        white-space: pre-wrap;
+    }
+    button {
+        display: block;
+        width: 100%;
+        padding: 15px;
+        background: #00c6ff;
+        border: none;
+        border-radius: 10px;
+        font-size: 18px;
+        color: white;
+        cursor: pointer;
+        margin-top: 20px;
+        transition: all 0.3s ease;
+    }
+    button:hover {
+        background: #0072ff;
+        transform: scale(1.05);
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>Nâng cấp Windows Home → Pro</h1>
+
+    <p>Thực hiện các bước sau để nâng cấp Windows từ Home lên Pro mà <strong>không mất dữ liệu</strong>:</p>
+
+    <div class="note">
+        <strong>💡 Lưu ý quan trọng:</strong> Để chắc chắn, hãy <strong>sao lưu dữ liệu</strong> vào ổ D trước khi nâng cấp.
+    </div>
+
+    <p>1️⃣ Mở CMD với quyền <strong>Admin</strong> (Run as Administrator).</p>
+
+    <p>2️⃣ Chạy lần lượt các lệnh sau:</p>
+
+    <code>sc config LicenseManager start= auto &amp; net start LicenseManager</code>
+    <code>sc config wuauserv start= auto &amp; net start wuauserv</code>
+    <code>changepk /productkey VK7JG-NPHTM-C97JM-9MPGT-3V66T</code>
+
+    <p>3️⃣ Sau khi chạy xong, <strong>khởi động lại máy tính</strong> để hệ thống update và nâng cấp lên Pro.</p>
+
+    <button onclick="alert('Chúc bạn thành công! Máy tính sẽ nâng cấp lên Pro sau khi restart.')">✅ Xong, tôi đã hiểu</button>
+</div>
+</body>
+</html>
